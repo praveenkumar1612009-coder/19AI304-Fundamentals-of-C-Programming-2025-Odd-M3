@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 
+# Date :18.11.2026 
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -28,7 +28,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="562" height="487" alt="image" src="https://github.com/user-attachments/assets/54257713-c25e-4b50-87bd-fb4d80658628" />
+
 # Output:
+<img width="557" height="162" alt="image" src="https://github.com/user-attachments/assets/b4f928d5-1282-4007-8ae1-e46589c93d6a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -37,7 +41,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:12
   Develop a C program to read a matrix and find its saddle point. A saddle point is an element that is the minimum in its row and also the maximum in its column. If such an element exists, display its position and value.
-# Date : 
+# Date : 18.11.2026
 # Aim:
   To develop a C program that inputs a matrix, checks each row for its minimum element, verifies whether that element is also the maximum in its corresponding column, and displays the saddle point and its position if it exists.
 # Algorithm:
@@ -67,7 +71,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="707" height="747" alt="image" src="https://github.com/user-attachments/assets/a5da7ef3-4b8a-4832-960a-933df2a035e5" />
+
 # Output:
+<img width="593" height="257" alt="image" src="https://github.com/user-attachments/assets/c5d6bb10-294a-48f4-b2c8-6f5d028e72dd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -76,7 +84,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:13
   Formulate a C program to reverse a string entered by the user and display the reversed string.
-# Date : 
+# Date : 18.11.2026
 # Aim:
   To formulate a C program that reads a string from the user, reverses it, and prints the reversed string.
 # Algorithm:
@@ -101,7 +109,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="707" height="495" alt="image" src="https://github.com/user-attachments/assets/40590d82-71de-4e86-a2ed-35806eb3ae61" />
+
 # Output:
+<img width="557" height="151" alt="image" src="https://github.com/user-attachments/assets/71131584-9137-4106-b3ee-62d08639719f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -109,7 +121,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
-# Date : 
+# Date : 18.11.2026
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
@@ -135,7 +147,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="796" height="643" alt="image" src="https://github.com/user-attachments/assets/cc7cf7c2-7bad-46d6-a3c2-c2196057d974" />
+
 # Output:
+<img width="601" height="287" alt="image" src="https://github.com/user-attachments/assets/6252756f-8570-4086-b97b-7320357aac5d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -144,7 +160,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:15
   Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
-# Date : 
+# Date : 18.11.2026
 # Aim:
   To formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Algorithm:
@@ -169,7 +185,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8: 
   Stop
 # Program:
+<img width="532" height="741" alt="image" src="https://github.com/user-attachments/assets/7a58679a-e248-4905-978b-4f86a657c9d3" />
+
 # Output:
+<img width="530" height="123" alt="image" src="https://github.com/user-attachments/assets/fff2322d-a4d9-47b8-8dec-8d7734add4e1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
